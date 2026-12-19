@@ -509,3 +509,6 @@ export type { RpcTransaction } from './typeGuards';
 
 export { GATES, MAX_QUBITS, QuantumCircuit, rotationX, rotationY, rotationZ } from './quantum';
 export type { Complex, Gate2 } from './quantum';
+
+export { InferenceEngine, ModelError, validateModel } from './inference';
+export type { Activation, DenseLayerSpec, ModelSpec } from './inference';
