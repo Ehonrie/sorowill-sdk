@@ -515,3 +515,11 @@ export type { Activation, DenseLayerSpec, ModelSpec } from './inference';
 
 export { attachChartHandlers, barChart, escapeXml, lineChart, pieChart } from './visualization';
 export type { ChartOptions, DataPoint } from './visualization';
+
+export { Scene as Scene3D, createCube, parseObj } from './render3d';
+export type {
+  Camera as Camera3D,
+  DirectionalLight,
+  Mesh as Mesh3D,
+  Vec3,
+} from './render3d';
