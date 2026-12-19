@@ -507,19 +507,22 @@ export {
 } from './typeGuards';
 export type { RpcTransaction } from './typeGuards';
 
-export { GATES, MAX_QUBITS, QuantumCircuit, rotationX, rotationY, rotationZ } from './quantum';
-export type { Complex, Gate2 } from './quantum';
+export { ServiceLocator, ServiceNotFoundError } from './serviceLocator';
 
-export { InferenceEngine, ModelError, validateModel } from './inference';
-export type { Activation, DenseLayerSpec, ModelSpec } from './inference';
+export { weaveAspects } from './aspects';
+export type { Aspect, JoinPoint } from './aspects';
 
-export { attachChartHandlers, barChart, escapeXml, lineChart, pieChart } from './visualization';
-export type { ChartOptions, DataPoint } from './visualization';
+export {
+  DecoratorChain,
+  chain as chainDecorators,
+  component as createComponent,
+  composeDecorators,
+  decorate as decorateComponent,
+  withResultMapper,
+  withRetryDecorator,
+  withTimeoutDecorator,
+} from './decoratorPattern';
+export type { Component as DecoratedComponent, ComponentDecorator } from './decoratorPattern';
 
-export { Scene as Scene3D, createCube, parseObj } from './render3d';
-export type {
-  Camera as Camera3D,
-  DirectionalLight,
-  Mesh as Mesh3D,
-  Vec3,
-} from './render3d';
+export { ObjectPool, PoolClosedError } from './objectPool';
+export type { ObjectPoolOptions, PoolStats } from './objectPool';
