@@ -512,3 +512,6 @@ export type { Complex, Gate2 } from './quantum';
 
 export { InferenceEngine, ModelError, validateModel } from './inference';
 export type { Activation, DenseLayerSpec, ModelSpec } from './inference';
+
+export { attachChartHandlers, barChart, escapeXml, lineChart, pieChart } from './visualization';
+export type { ChartOptions, DataPoint } from './visualization';
