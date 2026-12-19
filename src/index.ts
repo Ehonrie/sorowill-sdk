@@ -506,3 +506,6 @@ export {
   isWillStatus,
 } from './typeGuards';
 export type { RpcTransaction } from './typeGuards';
+
+export { GATES, MAX_QUBITS, QuantumCircuit, rotationX, rotationY, rotationZ } from './quantum';
+export type { Complex, Gate2 } from './quantum';
